@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>امیرحسین عابدینی ریزی | معماری روایتِ برند، روزنامه‌نگار و فیلم‌ساز</title>
+  <meta name="description" content="پورتفولیو رسمی امیرحسین عابدینی ریزی؛ کارشناس روابط عمومی گروه توکا فولاد، خبرنگار و تدوینگر پیشین صداوسیما، مستندساز و کارشناس حقوق و مدیریت رسانه." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            vazir: ['Vazirmatn', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Font: Vazirmatn -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <style>
+    :root {
+      scroll-padding-top: 88px;
+    }
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      letter-spacing: -0.15px;
+    }
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .dark .glassmorphism {
+      background: rgba(11, 15, 25, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .studio-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+    .dark .studio-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+    }
+
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 2.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #3b82f6, #818cf8);
+      z-index: 100;
+      transition: width 0.08s linear;
+    }
+
+    .lens-card, .work-card, .value-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .lens-card:hover, .work-card:hover, .value-card:hover {
+      transform: translateY(-4px);
+    }
+    .work-card[hidden] {
+      display: none !important;
+    }
+
+    .cat-btn {
+      transition: all 0.2s ease;
+    }
+    .cat-btn.is-active {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
+      box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.55);
+    }
+
+    #videoModal.open {
+      display: flex;
+      animation: fadeIn 0.2s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 dark:bg-[#0b0f19] dark:text-slate-100 transition-colors duration-300 selection:bg-blue-600 selection:text-white">
+
+  <!-- Editorial Scroll Progress -->
+  <div id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glassmorphism border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#about" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-blue-500/20 group-hover:scale-105 transition">
+          ع
+        </div>
+        <div>
+          <span class="font-bold text-base sm:text-lg tracking-tight block text-slate-900 dark:text-white">امیرحسین عابدینی ریزی</span>
+          <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            معماری روایتِ برند · خبر و پخش · فیلم‌سازی
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">پروفایل</a>
+        <a href="#lens" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">منطق روایت</a>
+        <a href="#experience" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">مسیر شغلی</a>
+        <a href="#portfolio" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">آرشیو آثار</a>
+        <a href="#skills" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">ارزش‌آفرینی و ابزار</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="themeToggle" aria-label="تغییر تم روشن و تاریک" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition">
+          <i id="themeIcon" class="ph ph-sun text-lg"></i>
+        </button>
+
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold shadow-md shadow-blue-500/20 transition-all hover:scale-[1.02]">
+          <span>شروع گفت‌وگو</span>
+          <i class="ph ph-arrow-left"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="about" class="relative pt-10 pb-16 md:py-20 studio-grid overflow-hidden">
+    <div class="pointer-events-none absolute -top-24 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 right-1/4 w-80 h-80 bg-indigo-600/10 rounded-full blur-3xl"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 text-xs font-medium text-slate-700 dark:text-slate-300 shadow-sm">
+            <span class="relative flex items-center gap-1.5 text-red-500 font-bold text-[11px] tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-red-500 animate-ping absolute"></span>
+              <span class="w-2 h-2 rounded-full bg-red-500 relative"></span>
+              ON AIR
+            </span>
+            <span class="text-slate-300 dark:text-slate-700">|</span>
+            <span>پشت دوربینِ صنعت، جلوی دوربینِ خبر</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white leading-[1.35] sm:leading-[1.22]">
+            جایی که «دقتِ حقوق»، «سرعتِ خبر»<br class="hidden sm:block" />
+            و <span class="bg-gradient-to-l from-blue-400 via-blue-500 to-indigo-400 bg-clip-text text-transparent">«سینمای برند»</span> به هم می‌رسند
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-8 max-w-2xl mx-auto lg:mx-0">
+            بیشتر سازمان‌ها مشکلِ «کمبود دستاورد» ندارند؛ مشکلِ «روایت‌نشدنِ درست» دارند. من امیرحسین عابدینی ریزی‌ام؛ با چهار سال زیستن در اتاق خبر و پخش زنده صداوسیما، تحصیل در <strong class="text-slate-900 dark:text-white font-semibold">حقوق</strong> و <strong class="text-slate-900 dark:text-white font-semibold">مدیریت رسانه</strong>، و حضور در خط مقدم روابط عمومی هلدینگ‌های صنعتی، عدد و خط تولید و رویداد را به <strong class="text-slate-900 dark:text-white font-semibold">اعتمادِ عمومی</strong> ترجمه می‌کنم.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="#portfolio" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all shadow-lg shadow-blue-600/20 flex items-center gap-2">
+              <i class="ph ph-play-circle text-lg"></i>
+              <span>تماشای نمونه‌کارها</span>
+            </a>
+            <a href="رزومه%2009-05.pdf" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500/50 text-slate-800 dark:text-slate-200 font-semibold text-sm transition flex items-center gap-2">
+              <i class="ph ph-file-pdf text-lg text-blue-500"></i>
+              <span>دریافت رزومه PDF</span>
+            </a>
+            <button onclick="copyText('09137282820', 'شماره تماس کپی شد')" class="px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800/70 text-slate-600 dark:text-slate-300 font-medium text-sm transition flex items-center gap-2">
+              <i class="ph ph-copy text-base"></i>
+              <span dir="ltr">0913 728 2820</span>
+            </button>
+          </div>
+
+          <div class="pt-5 mt-2 border-t border-slate-200/70 dark:border-slate-800/80 flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 text-xs text-slate-500 dark:text-slate-400">
+            <span class="flex items-center gap-1.5"><i class="ph ph-scales text-blue-500"></i> مصونیت حقوقی در پیام</span>
+            <span class="flex items-center gap-1.5"><i class="ph ph-broadcast text-blue-500"></i> تصمیم‌گیری در ثانیه آنتن زنده</span>
+            <span class="flex items-center gap-1.5"><i class="ph ph-film-slate text-blue-500"></i> قاب، ریتم و روایت سینمایی</span>
+          </div>
+        </div>
+
+        <!-- Profile Frame -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-[360px]">
+            <div class="absolute -inset-1 bg-gradient-to-tr from-blue-600/40 via-indigo-600/30 to-cyan-500/20 rounded-3xl blur-xl opacity-70"></div>
+            <div class="relative bg-white dark:bg-[#111827] rounded-3xl border border-slate-200 dark:border-slate-800 p-5 shadow-2xl space-y-5">
+
+              <div class="aspect-[4/4.3] rounded-2xl bg-slate-900 overflow-hidden relative border border-slate-700/60 group">
+                <img
+                  id="profilePhoto"
+                  src="https://drive.google.com/thumbnail?id=1nUjJhwK_KhtT8DKmrcYUHe0nbNtUnHg2&sz=w1200"
+                  data-fallback1="https://lh3.googleusercontent.com/d/1nUjJhwK_KhtT8DKmrcYUHe0nbNtUnHg2=w1200"
+                  data-fallback2="https://drive.google.com/uc?export=view&id=1nUjJhwK_KhtT8DKmrcYUHe0nbNtUnHg2"
+                  alt="تصویر پرتره امیرحسین عابدینی ریزی"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-[1.03]"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/15 to-transparent"></div>
+
+                <span class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-white/40 rounded-tr-sm"></span>
+                <span class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-white/40 rounded-tl-sm"></span>
+
+                <div class="absolute bottom-3 right-3 left-3 bg-slate-950/75 backdrop-blur-md p-3 rounded-xl border border-white/10">
+                  <div class="flex items-center justify-between gap-2">
+                    <div>
+                      <div class="text-sm font-bold text-white">امیرحسین عابدینی ریزی</div>
+                      <div class="text-[11px] text-blue-400 mt-0.5">کارشناس روابط عمومی توکا فولاد · اصفهان</div>
+                    </div>
+                    <span class="px-2 py-1 rounded-md bg-blue-500/20 border border-blue-400/30 text-[10px] font-bold text-blue-300 tracking-wider">PR &amp; MEDIA</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200/70 dark:border-slate-800">
+                  <span class="text-[10px] text-slate-400 block">تحصیلات فعلی</span>
+                  <span class="font-bold text-slate-800 dark:text-slate-100 mt-0.5 block">ارشد مدیریت رسانه</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200/70 dark:border-slate-800">
+                  <span class="text-[10px] text-slate-400 block">پایه کارشناسی</span>
+                  <span class="font-bold text-slate-800 dark:text-slate-100 mt-0.5 block">حقوق (معدل ۱۷)</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+                <button onclick="copyText('amirhossein4279@gmail.com', 'ایمیل کپی شد')" class="text-[11px] text-slate-500 dark:text-slate-400 hover:text-blue-500 transition flex items-center gap-1.5" dir="ltr">
+                  <i class="ph ph-envelope-simple text-sm text-blue-500"></i>
+                  <span>amirhossein4279@gmail.com</span>
+                </button>
+                <div class="flex items-center gap-2">
+                  <a href="https://ir.linkedin.com/in/amirhossein-abediny" target="_blank" rel="noopener noreferrer" aria-label="لینکدین" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                    <i class="ph ph-linkedin-logo text-base"></i>
+                  </a>
+                  <a href="https://instagram.com/amirhossein_abediny" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition">
+                    <i class="ph ph-instagram-logo text-base"></i>
+                  </a>
+                  <a href="https://t.me/amirhossein_abediny" target="_blank" rel="noopener noreferrer" aria-label="تلگرام" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-sky-500 hover:text-white transition">
+                    <i class="ph ph-telegram-logo text-base"></i>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Key Impact Metrics Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-14">
+        <div class="p-4 sm:p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 border border-slate-200 dark:border-slate-800/90">
+          <div class="text-2xl sm:text-3xl font-black text-blue-600 dark:text-blue-400">+۷ سال</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400 mt-1 font-medium">زیست حرفه‌ای از تحریریه محلی تا پخش زنده صداوسیما و هلدینگ فولادی</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 border border-slate-200 dark:border-slate-800/90">
+          <div class="text-2xl sm:text-3xl font-black text-indigo-600 dark:text-indigo-400">۴ عنوان</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400 mt-1 font-medium">کارمند نمونه ۱۴۰۵، خبرنگار جهادی برتر، رتبه اول مستند و سردبیر نمونه</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 border border-slate-200 dark:border-slate-800/90">
+          <div class="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400">+۳۰٪ رشد</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400 mt-1 font-medium">افزایش ترافیک وب و فروش از مسیر محتوای بصری و کمپین‌های دقیق</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 border border-slate-200 dark:border-slate-800/90">
+          <div class="text-2xl sm:text-3xl font-black text-amber-500">۳۶۰ درجه</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400 mt-1 font-medium">از ایده و مصاحبه در کابین بالگرد تا اصلاح رنگ، موشن و آنتن زنده</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2. Thoughtful Section: 3 Rare Lenses + 4-Step Narrative Architecture -->
+  <section id="lens" class="py-16 border-y border-slate-200 dark:border-slate-800/80 bg-slate-100/60 dark:bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+
+      <div class="rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">THE UNFAIR ADVANTAGE</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-1">چرا ترکیب «حقوق + صداوسیما + تصویرسازی» کمیاب است؟</h2>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 max-w-md leading-6">
+            معمولاً تیم‌های روابط عمومی بین «کارشناس حقوقی»، «خبرنگار سریع» و «تدوینگر خلاق» تقسیم می‌شوند؛ این سه تجربه در کارنامه من به یک نگاه واحد تبدیل شده‌اند.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-6">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-blue-500">
+              <i class="ph ph-scales text-lg"></i>
+              <span>لنز ۱: ذهنیت حقوقی</span>
+            </div>
+            <h3 class="font-bold text-sm text-slate-900 dark:text-white">بیانیه‌ای که حاشیه نمی‌سازد</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              درک چارچوب‌های حقوقی، مرزبندی‌های شرکت‌های بورسی و مسئولیت مدنی پیام؛ یعنی انتشار خبری که هم قانع‌کننده است و هم بدون ریسکِ ارتباطی.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-rose-400">
+              <i class="ph ph-broadcast text-lg"></i>
+              <span>لنز ۲: نبض اتاق خبر و Aviwest</span>
+            </div>
+            <h3 class="font-bold text-sm text-slate-900 dark:text-white">آرامش در ثانیه‌های بحران و آنتن</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              تجربه پخش زنده و خبرنگاری میدانی، سرعتِ شکارِ سوژه و تصمیم‌گیری بدون خطا در شلوغ‌ترین نمایشگاه‌ها و حساس‌ترین نشست‌های خبری را ساخته است.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400">
+              <i class="ph ph-aperture text-lg"></i>
+              <span>لنز ۳: زبانِ تصویر و تدوین</span>
+            </div>
+            <h3 class="font-bold text-sm text-slate-900 dark:text-white">تبدیل صنعتِ سنگین به احساسِ انسانی</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              از کوره فولاد تا آیین پرواز خلبانان؛ می‌دانم کجا باید مکث کرد، کدام کات ریتم می‌سازد و چگونه یک گزارش رسمی را تبدیل به اثری تماشایی کرد.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">EDITORIAL ARCHITECTURE</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1.5">مسیر تبدیل یک اتفاق خام به روایتِ ماندگار</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-md leading-6">
+            رسانه بدون استراتژی فقط صدا تولید می‌کند، و استراتژی بدون تصویرِ خوب دیده نمی‌شود.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <article class="lens-card p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/50">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-black text-blue-500 tracking-widest">01 / DISCOVERY</span>
+              <i class="ph ph-magnifying-glass text-xl text-blue-500/70"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">پژوهش و افکارسنجی</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              پیش از روشن کردن دوربین، سوالِ پنهانِ مخاطب را پیدا می‌کنیم؛ کدام زاویه دید، کنجکاوی می‌آفریند و کدام حقیقت اعتماد می‌سازد؟
+            </p>
+          </article>
+
+          <article class="lens-card p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-black text-indigo-400 tracking-widest">02 / SCRIPT &amp; VOICE</span>
+              <i class="ph ph-pen-nib text-xl text-indigo-400/70"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">معماری تیتر و سناریو</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              ترجمه اعداد خشک صنعتی به بیانیه مطبوعاتی زنده، گفت‌وگوی بی‌تکلف با مدیران و سناریوی تصویری چندزبانه.
+            </p>
+          </article>
+
+          <article class="lens-card p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-black text-emerald-400 tracking-widest">03 / PRODUCTION</span>
+              <i class="ph ph-video-camera text-xl text-emerald-400/70"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">قاب، نور و تدوین ریتمیک</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              تصویربرداری میدانی و استودیویی، تدوین در پریمیر و فاینال‌کات، اصلاح رنگ داوینچی، طراحی صدا در آدیشن و موشن‌گرافیک.
+            </p>
+          </article>
+
+          <article class="lens-card p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-amber-500/50">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-black text-amber-400 tracking-widest">04 / AMPLIFY</span>
+              <i class="ph ph-megaphone text-xl text-amber-400/70"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">پخش، رویداد و بازخورد</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              تعامل فعال با رسانه‌ها، پوشش نمایشگاه‌های متافو و کیش، هم‌افزایی با شرکت‌های تابعه و رصد اثر پیام بر تصویر برند.
+            </p>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. Experience Section -->
+  <section id="experience" class="py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">CAREER TIMELINE</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1.5">مسیر حرفه‌ای در رسانه، صداوسیما و صنعت</h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1.5">پیش از دیدن آثار، ببینید این تجربه در چه سازمان‌هایی صیقل خورده است.</p>
+        </div>
+
+        <div class="inline-flex p-1 rounded-xl bg-slate-200/80 dark:bg-slate-800/80 self-start shrink-0">
+          <button onclick="switchExpTab('main')" id="tabMainBtn" class="px-4 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-sm transition">نقش‌های محوری</button>
+          <button onclick="switchExpTab('all')" id="tabAllBtn" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">پروژه‌ها و سوابق تکمیلی</button>
+        </div>
+      </div>
+
+      <div id="expMain" class="space-y-6 relative before:absolute before:top-2 before:bottom-2 before:right-3.5 md:before:right-1/2 before:w-px before:bg-slate-300 dark:before:bg-slate-800">
+
+        <div class="relative flex flex-col md:flex-row gap-6 md:gap-12 items-start">
+          <div class="md:w-1/2 md:text-left pr-10 md:pr-0">
+            <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-bold bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 mb-2">آبان ۱۴۰۳ — اکنون</span>
+            <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">کارشناس روابط عمومی</h3>
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5">هلدینگ سرمایه‌گذاری توکا فولاد · اصفهان</div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-7">
+              افکارسنجی، هویت و برندسازی، تولید کلیپ‌های معرفی و مستند، ایده‌پردازی و سناریونویسی، حضور رسانه‌ای در نمایشگاه‌های متافو و سمپوزیوم کیش و هم‌افزایی با روابط عمومی شرکت‌های زیرمجموعه.
+            </p>
+          </div>
+          <div class="absolute right-3.5 md:right-1/2 translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full bg-blue-600 ring-4 ring-slate-50 dark:ring-[#0b0f19]"></div>
+          <div class="md:w-1/2 hidden md:block"></div>
+        </div>
+
+        <div class="relative flex flex-col md:flex-row gap-6 md:gap-12 items-start">
+          <div class="md:w-1/2 hidden md:block"></div>
+          <div class="absolute right-3.5 md:right-1/2 translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full bg-indigo-500 ring-4 ring-slate-50 dark:ring-[#0b0f19]"></div>
+          <div class="md:w-1/2 pr-10 md:pr-0">
+            <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-2">اسفند ۱۳۹۹ — آبان ۱۴۰۳</span>
+            <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">خبرنگار، تدوینگر، گرافیست و مسئول پخش زنده</h3>
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5">سازمان صدا و سیما · مرکز اصفهان</div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-7">
+              خبرنگاری حوزه دستاوردهای نظامی، تحقیق و مصاحبه با افراد کلیدی، تدوینگر استودیو پخش خبر و گرافیست واحد خبر، تصویربرداری استودیویی و میدانی و مسئولیت پخش زنده Aviwest مرکز اصفهان.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative flex flex-col md:flex-row gap-6 md:gap-12 items-start">
+          <div class="md:w-1/2 md:text-left pr-10 md:pr-0">
+            <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-2">مهر ۱۴۰۲ — اسفند ۱۴۰۲</span>
+            <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">کارشناس دیجیتال مارکتینگ و گرافیک</h3>
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5">هلدینگ بسپار شیمی سپیدان</div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-7">
+              ساخت کلیپ معرفی شرکت به ۴ زبان، طراحی کمپین‌های دیجیتال با رشد ۳۰٪ ترافیک وب‌سایت، مدیریت تبلیغات PPC و تولید محتوای نمایشگاهی و هویت محصولات.
+            </p>
+          </div>
+          <div class="absolute right-3.5 md:right-1/2 translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full bg-slate-400 ring-4 ring-slate-50 dark:ring-[#0b0f19]"></div>
+          <div class="md:w-1/2 hidden md:block"></div>
+        </div>
+
+        <div class="relative flex flex-col md:flex-row gap-6 md:gap-12 items-start">
+          <div class="md:w-1/2 hidden md:block"></div>
+          <div class="absolute right-3.5 md:right-1/2 translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full bg-slate-400 ring-4 ring-slate-50 dark:ring-[#0b0f19]"></div>
+          <div class="md:w-1/2 pr-10 md:pr-0">
+            <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-2">مهر ۱۳۹۸ — شهریور ۱۴۰۲</span>
+            <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">سردبیر نشریه</h3>
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5">نشریه دانشجویی نقطه ویرگول · دانشگاه آزاد خمینی‌شهر</div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-7">
+              هدایت تیم تحریریه، ویراستاری و ارزیابی مقالات علمی و خبری؛ برگزیده به عنوان سردبیر نمونه دانشگاهی.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="expAll" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-blue-500">فروردین ۱۴۰۴ — اکنون</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">تدوینگر · نماینده مجلس شورای اسلامی</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">اصفهان · تدوین و بسته‌بندی رسانه‌ای گزارش‌های پارلمانی و مردمی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-blue-500">اردیبهشت — خرداد ۱۴۰۴</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">فیلمبردار و تدوینگر · جام بین‌المللی تختی</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">اصفهان · تولید محتوای تصویری مسابقات بین‌المللی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">اسفند ۱۴۰۲ — شهریور ۱۴۰۳</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">خبرنگار پلیس · معاونت اجتماعی فراجا</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">استان اصفهان · پوشش خبری و اطلاع‌رسانی انتظامی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">دی ۱۳۹۹ — تیر ۱۴۰۰</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">رسانه و گرافیست · باشگاه ذوب‌آهن اصفهان</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">همکاری حرفه‌ای و داوطلبانه در گرافیک و رسانه ورزشی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">شهریور — اسفند ۱۳۹۹</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">خبرنگار · باشگاه خبرنگاران جوان</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">صداوسیمای اصفهان · گزارش‌گری و دریافت مدرک رسمی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">خرداد ۱۳۹۸ — آبان ۱۴۰۰</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">گرافیست و مستندساز · اداره تبلیغات لنجان</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">تولید آثار مستند و طراحی گرافیک فرهنگی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">تیر ۱۳۹۷ — مرداد ۱۳۹۸</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">خبرنگار · پایگاه خبری صدای لنجان</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">نخستین گام‌های حرفه‌ای در خبرنویسی میدانی</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800">
+          <span class="text-[11px] font-bold text-slate-400">۱۳۹۶ و ۱۳۹۹</span>
+          <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-1.5">فعالیت‌های داوطلبانه گرافیک و محتوا</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">بسیج ناحیه لنجان (۱۳۹۶) و باشگاه ذوب‌آهن (بهمن ۹۹ تا خرداد ۱۴۰۰)</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. Portfolio Section -->
+  <section id="portfolio" class="py-20 bg-slate-100/60 dark:bg-slate-900/35 border-y border-slate-200 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">SELECTED REEL &amp; ARCHIVE</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1.5">سندِ تصویریِ کارنامه؛ قاب‌هایی که دیده شدند</h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-2">
+            برای تماشای مستقیم هر اثر در سینمای داخلی سایت (از آپارات یا گوگل‌درایو)، روی کارت آن کلیک کنید.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="دسته‌بندی نمونه‌کارها">
+          <button class="cat-btn is-active px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300" data-cat="all">
+            همه آثار <span class="opacity-70 mr-1">(۸)</span>
+          </button>
+          <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300" data-cat="news">
+            خبر و صداوسیما <span class="opacity-70 mr-1">(۱)</span>
+          </button>
+          <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300" data-cat="pr">
+            روابط عمومی و صنعت <span class="opacity-70 mr-1">(۵)</span>
+          </button>
+          <button class="cat-btn px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300" data-cat="doc">
+            مستند و رویداد <span class="opacity-70 mr-1">(۲)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="portfolioGrid">
+
+        <!-- FEATURED SPOTLIGHT: IRIB Isfahan Solo Pilots Report (APARAT DIRECT EMBED: t26jgef) -->
+        <article
+          id="iribFeaturedCard"
+          class="work-card lg:col-span-3 group rounded-3xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-blue-500/30 hover:border-blue-500 overflow-hidden cursor-pointer shadow-lg"
+          data-cat="news"
+          data-source="aparat"
+          data-aparat-id="t26jgef"
+          data-title="گزارش رسمی صداوسیما: «استقبال گرم از خلبانان جویای نام با سطل آب سرد» (جشن سلویی)"
+          data-role="خبرنگار میدانی، مصاحبه‌گر داخل کابین و باند، سناریو و پلاتوی پایانی"
+          data-client="خبرگزاری صدا و سیمای مرکز اصفهان — پایگاه هوانیروز شهید وطن‌پور"
+          data-desc="گزارش رسمی پخش‌شده در صداوسیما از پایگاه هوانیروز شهید وطن‌پور اصفهان (گروه آموزش خلبانی شهید سرلشکر حسین قاسمی) با حضور امیر سرتیپ دوم خلبان علی اقلیمی (فرمانده پایگاه) و اشکان دلگشایی (فرمانده دانشکده آموزشی). روایت آموزش مستمر تا نخستین پرواز مستقل (سولو) ۱۰ دانشجوخلبان با بالگردهای بل ۲۰۶ و ۲۱۴، آیین سنتی آب‌ریزی و عبور از زیر قرآن، مصاحبه در کابین و پلاتوی پایانی روی باند پرواز."
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <!-- Visual Frame -->
+            <div class="lg:col-span-5 relative aspect-video lg:aspect-auto min-h-[230px] bg-gradient-to-br from-slate-950 via-rose-950/75 to-slate-900 overflow-hidden flex items-center justify-center">
+              <img id="aparatPoster_t26jgef" src="" alt="پوستر گزارش جشن سلویی خلبانان" class="hidden absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+              <div class="studio-grid absolute inset-0 opacity-40"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-slate-950/30"></div>
+              <div id="aparatFallback_t26jgef" class="relative z-10 text-center px-6 py-4 space-y-2.5">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/30 text-rose-300 text-[11px] font-bold backdrop-blur-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse"></span>
+                  FEATURED BROADCAST · ۰۲:۱۵
+                </div>
+                <div class="text-xl sm:text-2xl font-black text-white drop-shadow">جشن سلویی خلبانان هوانیروز</div>
+                <div class="text-[11px] text-slate-200">پایگاه شهید وطن‌پور اصفهان · پخش مستقیم آپارات</div>
+              </div>
+              <div class="absolute bottom-3.5 left-3.5 z-10 w-11 h-11 rounded-full bg-rose-600/95 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="ph ph-play-fill text-xl translate-x-[-1px]"></i>
+              </div>
+            </div>
+
+            <!-- Editorial Breakdown + Timecode Anatomy -->
+            <div class="lg:col-span-7 p-6 sm:p-7 flex flex-col justify-between space-y-4">
+              <div class="space-y-2.5">
+                <div class="flex flex-wrap items-center gap-2 text-[11px]">
+                  <span class="px-2.5 py-1 rounded-lg bg-rose-500/10 text-rose-500 dark:text-rose-400 font-bold border border-rose-500/20">گزارش رسمی صداوسیما</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">پایگاه شهید وطن‌پور اصفهان</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">۱۰ دانشجوخلبان · ۱۸۰ ساعت آموزش</span>
+                </div>
+
+                <h3 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white group-hover:text-blue-400 transition">
+                  آناتومی یک گزارش ۲ دقیقه‌ای: از «آب سردِ کنترل هیجان» تا پلاتو روی باند پرواز
+                </h3>
+
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-7">
+                  یک گزارش تلویزیونی موفق فقط چیدن تصاویر کنار هم نیست؛ <strong class="text-slate-900 dark:text-white">شکار نقطه اوج احساسی و انسانی در دل یک عملیات نظامی دقیق</strong> است. ساختار این گزارش با گفت‌وگوهای میدانی در چهار پرده طراحی شده است:
+                </p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
+                  <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800">
+                    <span class="text-[10px] font-mono font-bold text-rose-400 block" dir="ltr">00:00 — 00:28</span>
+                    <span class="text-[11px] font-bold text-slate-800 dark:text-slate-200 mt-0.5 block">آیین آب‌ریزی</span>
+                    <span class="text-[10px] text-slate-500">غلبه بر استرس و غرور</span>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800">
+                    <span class="text-[10px] font-mono font-bold text-blue-400 block" dir="ltr">00:29 — 01:01</span>
+                    <span class="text-[11px] font-bold text-slate-800 dark:text-slate-200 mt-0.5 block">برج مراقبت و قرآن</span>
+                    <span class="text-[10px] text-slate-500">پشتیبانی استاد و مرکز</span>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800">
+                    <span class="text-[10px] font-mono font-bold text-indigo-400 block" dir="ltr">01:02 — 01:55</span>
+                    <span class="text-[11px] font-bold text-slate-800 dark:text-slate-200 mt-0.5 block">مصاحبه درون کابین</span>
+                    <span class="text-[10px] text-slate-500">حس ناب استقلال پرواز</span>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800">
+                    <span class="text-[10px] font-mono font-bold text-emerald-400 block" dir="ltr">01:56 — 02:15</span>
+                    <span class="text-[11px] font-bold text-slate-800 dark:text-slate-200 mt-0.5 block">پلاتو روی باند</span>
+                    <span class="text-[10px] text-slate-500">امضای پایانی خبرنگار</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">نقش: خبرنگار میدانی، مصاحبه و پلاتو</span>
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-rose-500 dark:text-rose-400">
+                  <span>پخش مستقیم از آپارات</span>
+                  <i class="ph ph-play-circle text-base"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Baspar Chemi 4-Lang Video (APARAT DIRECT EMBED: V9idg) -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-cyan-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="pr"
+          data-source="aparat"
+          data-aparat-id="V9idg"
+          data-title="کلیپ معرفی ۴زبانه هلدینگ بسپار شیمی سپیدان"
+          data-role="کارگردانی محتوا، تدوین، گرافیک و دیجیتال مارکتینگ"
+          data-client="هلدینگ بسپار شیمی سپیدان"
+          data-desc="تولید کلیپ رسمی معرفی شرکت و خطوط تولید به ۴ زبان برای توسعه بازارهای صادراتی، حضور در نمایشگاه‌های بین‌المللی و کمپین‌های دیجیتال که به افزایش ۳۰ درصدی ترافیک وب‌سایت منجر شد."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-950 via-cyan-950 to-slate-900 overflow-hidden">
+            <img id="aparatPoster_V9idg" src="" alt="کلیپ معرفی ۴زبانه بسپار شیمی سپیدان" class="hidden w-full h-full object-cover opacity-85 group-hover:scale-105 transition duration-500" />
+            <div id="aparatFallback_V9idg" class="absolute inset-0 flex items-center justify-center text-center px-4">
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 text-[10px] font-bold mb-1.5">۴ زبان · پخش مستقیم آپارات</span>
+                <div class="text-base font-black text-white">بسپار شیمی سپیدان</div>
+              </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur border border-white/10 text-[10px] font-bold text-cyan-300">آپارات · ۴ زبانه</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/60">02</span>
+            <div class="absolute bottom-3 left-3 w-10 h-10 rounded-full bg-cyan-600/95 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+              <i class="ph ph-play-fill text-lg translate-x-[-1px]"></i>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-cyan-400 transition">کلیپ معرفی ۴زبانه هلدینگ بسپار شیمی</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">فیلم معرفی صنعتی به چهار زبان؛ رشد ۳۰٪ ترافیک وب‌سایت.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-cyan-500 font-semibold">
+              <span>پخش مستقیم از آپارات</span>
+              <i class="ph ph-play-circle"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Iran Zob -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="pr"
+          data-source="drive"
+          data-drive-id="1m6ZewiTzb2qpQmbKG2aNYxuM83UZUHKV"
+          data-title="کلیپ افتتاحیه کارخانه شماره ۲ ایران‌ذوب"
+          data-role="تصویربرداری، تدوین و گرافیک خبری-سازمانی"
+          data-client="گروه سرمایه‌گذاری توکا فولاد / ایران‌ذوب"
+          data-desc="تولید فیلم افتتاحیه خط تولید جدید با هدف نمایش ظرفیت صنعتی، دقت مهندسی و روایت رسمی برای پخش در مراسم افتتاحیه و رسانه‌ها."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 overflow-hidden">
+            <img src="https://drive.google.com/thumbnail?id=1m6ZewiTzb2qpQmbKG2aNYxuM83UZUHKV&sz=w800" alt="کلیپ افتتاحیه ایران‌ذوب" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur border border-white/10 text-[10px] font-bold text-blue-300">روابط عمومی</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/60">03</span>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-11 h-11 rounded-full bg-blue-600/90 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="ph ph-play-fill text-lg translate-x-[-1px]"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">کلیپ افتتاحیه کارخانه شماره ۲ ایران‌ذوب</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">فیلم معرفی و افتتاح پروژه صنعتی با ریتم تدوین سازمانی.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-blue-500 font-semibold">
+              <span>پخش داخل سایت</span>
+              <i class="ph ph-arrows-out-simple"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Metal Expo Tehran -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="pr"
+          data-source="drive"
+          data-drive-id="1X0f5i3iSB3rSvpzWRAPQ_jOkOwb47SW0"
+          data-title="پروموشن نمایشگاه بین‌المللی متافو تهران ۱۴۰۴"
+          data-role="ایده‌پردازی، تصویربرداری و تدوین"
+          data-client="گروه سرمایه‌گذاری توکا فولاد"
+          data-desc="تیزر معرفی و دعوت نمایشگاهی برای پوشش حضور هلدینگ در نمایشگاه تهران ۱۴۰۴ با تمرکز بر هویت بصری برند و پویایی غرفه."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 overflow-hidden">
+            <img src="https://drive.google.com/thumbnail?id=1X0f5i3iSB3rSvpzWRAPQ_jOkOwb47SW0&sz=w800" alt="پروموشن نمایشگاه تهران" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur border border-white/10 text-[10px] font-bold text-indigo-300">نمایشگاهی</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/60">04</span>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-11 h-11 rounded-full bg-indigo-600/90 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="ph ph-play-fill text-lg translate-x-[-1px]"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">پروموشن نمایشگاه تهران ۱۴۰۴</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">محتوای ویدیویی برای پرزنتیشن و حضور نمایشگاهی هلدینگ.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-blue-500 font-semibold">
+              <span>پخش داخل سایت</span>
+              <i class="ph ph-arrows-out-simple"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Rahbaran -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="pr"
+          data-source="drive"
+          data-drive-id="1JXPNiAHVfk7u5gM3wJ5hVyybEE3mIjXV"
+          data-title="آغاز فعالیت کارخانه راهبران و مصاحبه مدیرعامل"
+          data-role="مصاحبه، تصویربرداری و تدوین مستندگونه"
+          data-client="گروه توکا فولاد / شرکت راهبران"
+          data-desc="گزارش روایت‌محور از شروع به کار کارخانه راهبران همراه با گفت‌وگوی مدیریتی و به تصویر کشیدن خطوط اجرایی."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-900 overflow-hidden">
+            <img src="https://drive.google.com/thumbnail?id=1JXPNiAHVfk7u5gM3wJ5hVyybEE3mIjXV&sz=w800" alt="کارخانه راهبران" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur border border-white/10 text-[10px] font-bold text-emerald-300">مصاحبه و گزارش</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/60">05</span>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-11 h-11 rounded-full bg-emerald-600/90 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="ph ph-play-fill text-lg translate-x-[-1px]"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">آغاز فعالیت کارخانه راهبران و مصاحبه مدیرعامل</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">روایت تصویری راه‌اندازی کارخانه و گفت‌وگوی اختصاصی.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-blue-500 font-semibold">
+              <span>پخش داخل سایت</span>
+              <i class="ph ph-arrows-out-simple"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Nasooz Azar -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="pr"
+          data-source="drive"
+          data-drive-id="1zgyjpZTaGME8g5dshPMXyccYuTr1Gxn_"
+          data-title="پوشش مجمع عمومی شرکت بورسی نسوز آذر"
+          data-role="پوشش خبری، فیلمبرداری و تدوین"
+          data-client="هلدینگ توکا فولاد / نسوز آذر"
+          data-desc="ثبت و تدوین گزارش رسمی مجمع عمومی سالیانه سهامداران با رعایت استانداردهای اطلاع‌رسانی شرکت‌های بورسی."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-900 via-amber-950 to-slate-900 overflow-hidden">
+            <img src="https://drive.google.com/thumbnail?id=1zgyjpZTaGME8g5dshPMXyccYuTr1Gxn_&sz=w800" alt="مجمع نسوز آذر" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur border border-white/10 text-[10px] font-bold text-amber-300">رویداد بورسی</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/60">06</span>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-11 h-11 rounded-full bg-amber-600/90 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                <i class="ph ph-play-fill text-lg translate-x-[-1px]"></i>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">مجمع عمومی شرکت بورسی نسوز آذر</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">پوشش رسمی رویداد حاکمیت شرکتی و گزارش به سهامداران.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-blue-500 font-semibold">
+              <span>پخش داخل سایت</span>
+              <i class="ph ph-arrows-out-simple"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Faryad-e Khamoosh Documentary -->
+        <article
+          class="work-card group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="doc"
+          data-source="info"
+          data-title="مستند «فریاد خاموش» — برگزیده اول مستندسازی"
+          data-role="پژوهش، کارگردانی و مستندسازی"
+          data-client="جشنواره مستند استانی (آبان ۱۳۹۹)"
+          data-desc="اثر مستند برگزیده که موفق به کسب مقام اول مستندسازی در آبان ۱۳۹۹ شد. نسخه آرشیوی اثر برای ارائه در جلسات حضوری یا ارسال لینک اختصاصی آماده است."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-950 via-slate-800 to-slate-900 overflow-hidden flex items-center justify-center">
+            <div class="text-center z-10 px-4">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-[10px] font-bold mb-2">★ رتبه اول مستندسازی ۱۳۹۹</span>
+              <div class="text-xl font-black text-white tracking-tight">فریاد خاموش</div>
+              <div class="text-[10px] text-slate-400 tracking-widest mt-1 uppercase">Documentary Film</div>
+            </div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 border border-white/10 text-[10px] font-bold text-slate-300">مستند</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/50">07</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">مستند «فریاد خاموش»</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">کسب مقام اول جشنواره مستند؛ آبان ۱۳۹۹.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400 font-medium">
+              <span>مشاهده شناسنامه اثر</span>
+              <i class="ph ph-info"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Takhti International Cup -->
+        <article
+          class="work-card sm:col-span-2 lg:col-span-1 group rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/60 overflow-hidden cursor-pointer flex flex-col"
+          data-cat="doc"
+          data-source="info"
+          data-title="تولید تصویری جام بین‌المللی جهان‌پهلوان تختی"
+          data-role="فیلمبردار و تدوینگر میدانی"
+          data-client="مسابقات بین‌المللی جام تختی — اصفهان (۱۴۰۴)"
+          data-desc="فیلمبرداری ورزشی با ریتم بالا از رقابت‌ها و حواشی مسابقات بین‌المللی جام تختی در اصفهان و تدوین سریع برای انتشار رسانه‌ای هم‌زمان."
+        >
+          <div class="relative aspect-video bg-gradient-to-br from-slate-950 via-violet-950 to-slate-900 overflow-hidden flex items-center justify-center">
+            <div class="text-center z-10 px-4">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-violet-500/20 border border-violet-400/30 text-violet-300 text-[10px] font-bold mb-2">رویداد بین‌المللی ۱۴۰۴</span>
+              <div class="text-lg font-black text-white">جام جهان‌پهلوان تختی</div>
+              <div class="text-[10px] text-slate-400 tracking-widest mt-1 uppercase">Sports Broadcast &amp; Edit</div>
+            </div>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 border border-white/10 text-[10px] font-bold text-violet-300">رویداد ورزشی</span>
+            <span class="absolute top-3 left-3 text-[10px] font-mono text-white/50">08</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white group-hover:text-blue-400 transition">پوشش تصویری جام بین‌المللی تختی</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">فیلمبرداری و تدوین سریع مسابقات بین‌المللی در اصفهان.</p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400 font-medium">
+              <span>مشاهده شناسنامه پروژه</span>
+              <i class="ph ph-info"></i>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="mt-6 p-3.5 rounded-xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+        <i class="ph ph-info text-lg text-blue-500 shrink-0"></i>
+        <span>آثار آپارات بدون نیاز به تنظیم اضافی مستقیم داخل پخش‌کننده سایت اجرا می‌شوند؛ برای ویدیوهای گوگل‌درایو نیز کافیست اشتراک‌گذاری فایل در درایو روی حالت «Anyone with the link» باشد.</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. Value Scenarios + Skills, Education & Honors -->
+  <section id="skills" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-16">
+
+      <div>
+        <div class="mb-8">
+          <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">VALUE CREATION</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1.5">چه زمانی حضور من در تیم، بازی را تغییر می‌دهد؟</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="value-card p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-blue-500/50 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center text-xl">
+              <i class="ph ph-factory"></i>
+            </div>
+            <h3 class="font-extrabold text-base text-slate-900 dark:text-white">وقتی دستاورد فنی، داستانِ خوبی ندارد</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              افتتاح کارخانه، گزارش عملکرد هلدینگ یا معرفی محصول صادراتی به ۴ زبان؛ پروژه‌های صنعتی پیچیده را به فیلم‌ها و روایت‌هایی تبدیل می‌کنم که سرمایه‌گذار، مشتری و رسانه با آن ارتباط می‌گیرند.
+            </p>
+          </div>
+
+          <div class="value-card p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl">
+              <i class="ph ph-lightning"></i>
+            </div>
+            <h3 class="font-extrabold text-base text-slate-900 dark:text-white">وقتی رویداد یا بحران، سرعت و دقت می‌خواهد</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              پوشش نمایشگاه‌های بزرگ، مجامع بورسی یا مدیریت پاسخ‌گویی در بحران‌های خبری؛ تجربه استودیوی پخش زنده و سواد حقوقی اجازه نمی‌دهد تحت فشار زمان، خطای ارتباطی رخ دهد.
+            </p>
+          </div>
+
+          <div class="value-card p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl">
+              <i class="ph ph-intersect-three"></i>
+            </div>
+            <h3 class="font-extrabold text-base text-slate-900 dark:text-white">وقتی یک نفر باید کل خط تولیدِ محتوا را ببیند</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-6">
+              از افکارسنجی و ایده‌پردازی تا مصاحبه، فیلمبرداری، تدوین، گرافیک و انتشار؛ با شناخت کامل هر حلقه، بین تیم‌های اجرایی، روابط عمومی شرکت‌های تابعه و رسانه‌ها هماهنگی می‌سازم.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mb-8">
+          <span class="text-[11px] font-black tracking-[0.2em] text-blue-500 uppercase">TOOLKIT &amp; COMPETENCIES</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1.5">جعبه ابزار تخصصی و زبان</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="flex items-center gap-2.5 text-blue-500 font-bold text-sm">
+              <i class="ph ph-film-strip text-xl"></i>
+              <span>تصویر، تدوین و گرافیک</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Adobe Premiere Pro</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Final Cut Pro</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">After Effects</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Adobe Photoshop</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Illustrator</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">DaVinci Resolve</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Lightroom</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Adobe Audition</span>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="flex items-center gap-2.5 text-indigo-400 font-bold text-sm">
+              <i class="ph ph-newspaper text-xl"></i>
+              <span>روابط عمومی، تحریریه و پخش</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">روابط عمومی و برندسازی</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">افکارسنجی</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">دبیری و نگارش خبر</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">سناریونویسی</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">تهیه و تولید مستند</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">پخش زنده Aviwest</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">تاثیرگذاری و مذاکره</span>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2.5 text-emerald-400 font-bold text-sm">
+                <i class="ph ph-translate text-xl"></i>
+                <span>تسلط به زبان انگلیسی</span>
+              </div>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 font-bold">مسلط</span>
+            </div>
+            <div class="space-y-3 text-xs pt-1">
+              <div>
+                <div class="flex justify-between mb-1"><span class="text-slate-600 dark:text-slate-300">مهارت خواندن (Reading)</span><span class="text-slate-400">۸۰٪</span></div>
+                <div class="h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-4/5 bg-emerald-500 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span class="text-slate-600 dark:text-slate-300">مهارت نوشتن (Writing)</span><span class="text-slate-400">۸۰٪</span></div>
+                <div class="h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-4/5 bg-emerald-500 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span class="text-slate-600 dark:text-slate-300">مهارت گفتاری (Speaking)</span><span class="text-slate-400">۱۰۰٪</span></div>
+                <div class="h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-full bg-emerald-500 rounded-full"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span class="text-slate-600 dark:text-slate-300">مهارت شنیداری (Listening)</span><span class="text-slate-400">۸۰٪</span></div>
+                <div class="h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-4/5 bg-emerald-500 rounded-full"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 space-y-4">
+          <h3 class="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+            <i class="ph ph-graduation-cap text-blue-500 text-xl"></i>
+            تحصیلات و گواهینامه‌ها
+          </h3>
+          <div class="p-5 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 space-y-4">
+            <div class="pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span class="text-[11px] font-bold text-blue-500">۱۴۰۵ — اکنون</span>
+              <div class="font-bold text-sm text-slate-900 dark:text-white mt-0.5">کارشناسی ارشد علوم ارتباطات (مدیریت رسانه)</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">دانشگاه آزاد اسلامی واحد اصفهان</div>
+            </div>
+            <div class="pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span class="text-[11px] font-bold text-slate-400">۱۳۹۸ — ۱۴۰۲</span>
+              <div class="font-bold text-sm text-slate-900 dark:text-white mt-0.5">کارشناسی حقوق (معدل ۱۷)</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">دانشگاه آزاد اسلامی واحد خمینی‌شهر</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/70 dark:border-slate-800">
+                <div class="text-[10px] text-slate-400">شهریور ۱۴۰۴</div>
+                <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">فن بیان و سخنوری</div>
+                <div class="text-[10px] text-slate-500 mt-0.5">توکا نیرو سپاهان</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200/70 dark:border-slate-800">
+                <div class="text-[10px] text-slate-400">مرداد ۱۳۹۹</div>
+                <div class="text-xs font-bold text-slate-800 dark:text-slate-200 mt-0.5">گواهینامه خبرنگاری</div>
+                <div class="text-[10px] text-slate-500 mt-0.5">باشگاه خبرنگاران جوان</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <h3 class="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+            <i class="ph ph-medal text-amber-500 text-xl"></i>
+            افتخارات و عناوین برگزیده
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl shrink-0"><i class="ph ph-trophy"></i></div>
+              <div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">کارمند نمونه سال ۱۴۰۵</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">گروه سرمایه‌گذاری توکا فولاد</div>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl shrink-0"><i class="ph ph-star"></i></div>
+              <div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">خبرنگار جهادی برتر سال ۱۴۰۲</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">تقدیر در سطح استان · مرداد ۱۴۰۲</div>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-xl shrink-0"><i class="ph ph-film-reel"></i></div>
+              <div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">مقام اول مستند «فریاد خاموش»</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">جشنواره مستند استانی · آبان ۱۳۹۹</div>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white dark:bg-[#111827] border border-slate-200 dark:border-slate-800 flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center text-xl shrink-0"><i class="ph ph-article"></i></div>
+              <div>
+                <div class="font-bold text-sm text-slate-900 dark:text-white">سردبیر نمونه نشریه نقطه ویرگول</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">برگزیده نشریات دانشجویی · آذر ۱۳۹۷</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contact Section -->
+  <section id="contact" class="pb-20 pt-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0f1f45] via-[#172554] to-[#1e1b4b] border border-blue-500/30 p-8 sm:p-12 text-white shadow-2xl">
+        <div class="pointer-events-none absolute -left-20 -top-20 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl"></div>
+        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+          <div class="space-y-3 text-center lg:text-right max-w-xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-blue-200 text-xs font-bold">دعوت به گفت‌وگوی حرفه‌ای</span>
+            <h3 class="text-2xl sm:text-3xl font-black leading-snug">اگر پروژه‌تان فقط یک فیلم یا خبر نمی‌خواهد، بلکه «اثرگذاری» می‌خواهد</h3>
+            <p class="text-xs sm:text-sm text-blue-100/80 leading-7">
+              مشاوره و راهبری روابط عمومی، تولید فیلم‌های صنعتی و نمایشگاهی، مستندسازی و پوشش خبری در اصفهان و سراسر کشور.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0">
+            <a href="tel:09137282820" class="px-6 py-3.5 rounded-xl bg-white text-slate-950 font-bold text-sm hover:bg-blue-50 transition flex items-center justify-center gap-2 shadow-lg">
+              <i class="ph ph-phone-call text-lg text-blue-600"></i>
+              <span dir="ltr">0913 728 2820</span>
+            </a>
+            <a href="mailto:amirhossein4279@gmail.com" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+              <i class="ph ph-envelope text-lg"></i>
+              <span>ارسال ایمیل مستقیم</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-200 dark:border-slate-800/80 text-center text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© ۱۴۰۵ / ۲۰۲۶ امیرحسین عابدینی ریزی — تمامی حقوق محفوظ است.</p>
+      <p class="text-[11px] text-slate-400">اصفهان، خیابان طیب · ارتباط، روایت، تصویر</p>
+    </div>
+  </footer>
+
+  <!-- Cinema Video Lightbox Modal -->
+  <div id="videoModal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-4xl bg-[#0f172a] border border-slate-700/80 rounded-3xl overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-slate-800 flex items-center justify-between gap-4">
+        <div>
+          <h4 id="modalTitle" class="text-sm sm:text-base font-bold text-white"></h4>
+          <p id="modalRole" class="text-[11px] text-blue-400 mt-0.5"></p>
+        </div>
+        <button id="closeModalBtn" aria-label="بستن" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center transition">
+          <i class="ph ph-x text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Iframe Player Area (Drive & Aparat) -->
+      <div id="modalPlayerContainer" class="hidden aspect-video bg-black relative">
+        <iframe id="modalIframe" src="" class="w-full h-full border-0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>
+
+      <!-- Dossier Notice Area (for works without public video link yet) -->
+      <div id="modalNoVideoNotice" class="hidden p-8 text-center bg-slate-900/95 border-b border-slate-800 space-y-2.5">
+        <i class="ph ph-film-slate text-4xl text-blue-400"></i>
+        <p class="text-sm font-bold text-white" id="modalNoticeTitle">پرونده شناسنامه اثر</p>
+        <p class="text-xs text-slate-400 max-w-lg mx-auto leading-6" id="modalNoticeDesc"></p>
+      </div>
+
+      <!-- Modal Footer Details -->
+      <div class="p-5 space-y-3 bg-[#0b1120]">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="text-slate-400">کارفرما / مرجع: <strong id="modalClient" class="text-slate-200"></strong></span>
+          <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/30 text-blue-300 font-semibold transition">
+            <span id="modalExternalText">باز کردن در تب جدید</span>
+            <i class="ph ph-arrow-up-right"></i>
+          </a>
+        </div>
+        <p id="modalDesc" class="text-xs sm:text-sm text-slate-300 leading-7"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-6 z-50 translate-y-16 opacity-0 transition-all duration-300 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs font-bold shadow-xl flex items-center gap-2 pointer-events-none">
+    <i class="ph ph-check-circle text-base text-emerald-400 dark:text-emerald-600"></i>
+    <span id="toastMsg">کپی شد</span>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // 1. Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const html = document.documentElement;
+
+    function syncThemeIcon() {
+      if (html.classList.contains('dark')) {
+        themeIcon.classList.remove('ph-moon');
+        themeIcon.classList.add('ph-sun');
+      } else {
+        themeIcon.classList.remove('ph-sun');
+        themeIcon.classList.add('ph-moon');
+      }
+    }
+
+    const savedTheme = localStorage.getItem('portfolio_theme');
+    if (savedTheme === 'light') {
+      html.classList.remove('dark');
+    } else {
+      html.classList.add('dark');
+    }
+    syncThemeIcon();
+
+    themeToggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      localStorage.setItem('portfolio_theme', html.classList.contains('dark') ? 'dark' : 'light');
+      syncThemeIcon();
+    });
+
+    // 2. Scroll Progress Bar
+    const scrollProgress = document.getElementById('scrollProgress');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      scrollProgress.style.width = pct + '%';
+    }, { passive: true });
+
+    // 3. Profile Photo Fallback Chain
+    const profilePhoto = document.getElementById('profilePhoto');
+    let photoStep = 0;
+    profilePhoto.addEventListener('error', () => {
+      photoStep++;
+      if (photoStep === 1 && profilePhoto.dataset.fallback1) {
+        profilePhoto.src = profilePhoto.dataset.fallback1;
+      } else if (photoStep === 2 && profilePhoto.dataset.fallback2) {
+        profilePhoto.src = profilePhoto.dataset.fallback2;
+      }
+    });
+
+    // 4. Auto-fetch Aparat Poster Thumbnails (t26jgef & V9idg)
+    ['t26jgef', 'V9idg'].forEach(async (hash) => {
+      try {
+        const res = await fetch(`https://www.aparat.com/etc/api/video/videohash/${hash}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        const posterUrl = data?.video?.big_poster || data?.video?.small_poster;
+        if (posterUrl) {
+          const img = document.getElementById(`aparatPoster_${hash}`);
+          const fb = document.getElementById(`aparatFallback_${hash}`);
+          if (img) {
+            img.src = posterUrl;
+            img.onload = () => {
+              img.classList.remove('hidden');
+              if (fb && hash === 'V9idg') fb.classList.add('hidden');
+            };
+          }
+        }
+      } catch (e) {}
+    });
+
+    // 5. Portfolio Category Filtering
+    const catButtons = document.querySelectorAll('.cat-btn');
+    const workCards = document.querySelectorAll('.work-card');
+
+    catButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selected = btn.dataset.cat;
+        catButtons.forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        workCards.forEach(card => {
+          if (selected === 'all' || card.dataset.cat === selected) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+
+    // 6. Cinema Video Modal Logic (Aparat + Google Drive + Info Dossier)
+    const videoModal = document.getElementById('videoModal');
+    const modalIframe = document.getElementById('modalIframe');
+    const modalPlayerContainer = document.getElementById('modalPlayerContainer');
+    const modalNoVideoNotice = document.getElementById('modalNoVideoNotice');
+    const modalNoticeTitle = document.getElementById('modalNoticeTitle');
+    const modalNoticeDesc = document.getElementById('modalNoticeDesc');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalRole = document.getElementById('modalRole');
+    const modalClient = document.getElementById('modalClient');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalExternalLink = document.getElementById('modalExternalLink');
+    const modalExternalText = document.getElementById('modalExternalText');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    function resetModalMedia() {
+      modalIframe.src = '';
+      modalPlayerContainer.classList.add('hidden');
+      modalNoVideoNotice.classList.add('hidden');
+      modalExternalLink.classList.add('hidden');
+    }
+
+    workCards.forEach(card => {
+      card.addEventListener('click', () => {
+        resetModalMedia();
+
+        const source = card.dataset.source;
+        modalTitle.textContent = card.dataset.title;
+        modalRole.textContent = card.dataset.role;
+        modalClient.textContent = card.dataset.client;
+        modalDesc.textContent = card.dataset.desc;
+
+        if (source === 'aparat' && card.dataset.aparatId) {
+          const aid = card.dataset.aparatId;
+          modalPlayerContainer.classList.remove('hidden');
+          modalIframe.src = `https://www.aparat.com/video/video/embed/videohash/${aid}/vt/frame?titleShow=true`;
+          modalExternalLink.href = `https://www.aparat.com/v/${aid}`;
+          modalExternalText.textContent = 'تماشا در آپارات';
+          modalExternalLink.classList.remove('hidden');
+        } else if (source === 'drive' && card.dataset.driveId) {
+          const did = card.dataset.driveId;
+          modalPlayerContainer.classList.remove('hidden');
+          modalIframe.src = `https://drive.google.com/file/d/${did}/preview`;
+          modalExternalLink.href = `https://drive.google.com/file/d/${did}/view?usp=sharing`;
+          modalExternalText.textContent = 'باز کردن مستقیم در گوگل‌درایو';
+          modalExternalLink.classList.remove('hidden');
+        } else {
+          modalNoticeTitle.textContent = 'پرونده شناسنامه اثر';
+          modalNoticeDesc.textContent = 'نسخه آنلاین عمومی این اثر در حال حاضر متصل نشده است؛ مشخصات کامل و دستاورد پروژه در زیر ثبت شده و در صورت نیاز قابل ارائه است.';
+          modalNoVideoNotice.classList.remove('hidden');
+        }
+
+        videoModal.classList.remove('hidden');
+        videoModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeModal() {
+      videoModal.classList.add('hidden');
+      videoModal.classList.remove('open');
+      resetModalMedia();
+      document.body.style.overflow = '';
+    }
+
+    closeModalBtn.addEventListener('click', closeModal);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !videoModal.classList.contains('hidden')) closeModal();
+    });
+
+    // 7. Experience Tab Switcher
+    function switchExpTab(tab) {
+      const expMain = document.getElementById('expMain');
+      const expAll = document.getElementById('expAll');
+      const tabMainBtn = document.getElementById('tabMainBtn');
+      const tabAllBtn = document.getElementById('tabAllBtn');
+
+      if (tab === 'main') {
+        expMain.classList.remove('hidden');
+        expAll.classList.add('hidden');
+        tabMainBtn.classList.add('bg-white', 'dark:bg-slate-900', 'text-blue-600', 'dark:text-blue-400', 'shadow-sm');
+        tabMainBtn.classList.remove('text-slate-600', 'dark:text-slate-400');
+        tabAllBtn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-blue-600', 'dark:text-blue-400', 'shadow-sm');
+        tabAllBtn.classList.add('text-slate-600', 'dark:text-slate-400');
+      } else {
+        expMain.classList.add('hidden');
+        expAll.classList.remove('hidden');
+        tabAllBtn.classList.add('bg-white', 'dark:bg-slate-900', 'text-blue-600', 'dark:text-blue-400', 'shadow-sm');
+        tabAllBtn.classList.remove('text-slate-600', 'dark:text-slate-400');
+        tabMainBtn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-blue-600', 'dark:text-blue-400', 'shadow-sm');
+        tabMainBtn.classList.add('text-slate-600', 'dark:text-slate-400');
+      }
+    }
+
+    // 8. Copy to Clipboard with Toast
+    let toastTimer;
+    function copyText(text, msg) {
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        document.getElementById('toastMsg').textContent = msg;
+        toast.classList.remove('translate-y-16', 'opacity-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('translate-y-16', 'opacity-0');
+        }, 2500);
+      });
+    }
+  </script>
+</body>
+</html>
